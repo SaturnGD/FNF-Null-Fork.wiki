@@ -14,3 +14,14 @@ When you've created the folder, open the rendermode.lua script and find the line
 and change the output file from "set output here" to where you'd put your videos and at the end of the directory link, add "\outputFile.mp4", it doesn't need to be called outputFile.mp4, but it HAS to end with .mp4
 
 If ya struggle with getting rendering mode working, then I might have done something wrong or its broken.
+
+
+# Audio (Optional)
+If you want audio to be included, change
+
+```local addAudio = false -- usually you want to have this be set to true```
+
+to
+
+```local addAudio = true -- usually you want to have this be set to true```
+
